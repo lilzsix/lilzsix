@@ -76,7 +76,7 @@
 ### 📈 Actividad
 
 <p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=lilzsix&bg_color=1a0533&color=e9d7ff&line=ffd54a&point=ffffff&area=true&area_color=7b2ff7&title_color=ffd54a&hide_border=true&custom_title=Mi%20actividad%20en%20los%20%C3%BAltimos%2031%20d%C3%ADas" alt="gráfico de actividad"/>
+  <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=lilzsix&theme=dracula" alt="gráfico de actividad"/>
 </p>
 
 ### 🐍 Mis contribuciones
