@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1a0533"/>
+      <stop offset="0.45" stop-color="#4a148c"/>
+      <stop offset="1" stop-color="#2a0a4a"/>
+    </linearGradient>
+    <radialGradient id="halo" cx="22%" cy="50%" r="40%">
+      <stop offset="0" stop-color="#7b2ff7" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#7b2ff7" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fff3b0"/>
+      <stop offset="0.35" stop-color="#ffd54a"/>
+      <stop offset="0.7" stop-color="#e0a100"/>
+      <stop offset="1" stop-color="#a86b00"/>
+    </linearGradient>
+    <linearGradient id="shine" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#d99800"/>
+      <stop offset="0.4" stop-color="#ffd23f"/>
+      <stop offset="0.5" stop-color="#fffbe0"/>
+      <stop offset="0.6" stop-color="#ffd23f"/>
+      <stop offset="1" stop-color="#d99800"/>
+      <animate attributeName="x1" values="-1;1" dur="4s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="0;2" dur="4s" repeatCount="indefinite"/>
+    </linearGradient>
+    <linearGradient id="screen" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2a0a4a"/>
+      <stop offset="1" stop-color="#12021f"/>
+    </linearGradient>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="5" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <clipPath id="frame"><rect width="1200" height="300" rx="24"/></clipPath>
+    <style>
+      .float { animation: float 4s ease-in-out infinite; }
+      .f2 { animation-delay: -1.3s; }
+      .f3 { animation-delay: -2.6s; }
+      @keyframes float { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-12px); } }
+      .twinkle { animation: tw 2.4s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+      .t2 { animation-delay: -0.8s; } .t3 { animation-delay: -1.6s; }
+      @keyframes tw { 0%,100% { opacity: .2; transform: scale(.6); } 50% { opacity: 1; transform: scale(1.1); } }
+      .blink { animation: blink 1s steps(1) infinite; }
+      @keyframes blink { 50% { opacity: 0; } }
+      .pc { animation: bob 5s ease-in-out infinite; }
+      @keyframes bob { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-6px); } }
+      .type { animation: type 6s steps(40) infinite; }
+      @keyframes type { 0% { width: 0; } 50%,90% { width: 640px; } 100% { width: 0; } }
+    </style>
+    <clipPath id="typeclip"><rect class="type" x="430" y="170" width="640" height="50"/></clipPath>
+  </defs>
+
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="300" fill="url(#bg)"/>
+    <rect width="1200" height="300" fill="url(#halo)"/>
+
+    <!-- grid -->
+    <g stroke="#b388ff" stroke-opacity="0.18" stroke-width="1.5">
+      <line x1="0" y1="250" x2="1200" y2="250"/>
+      <line x1="0" y1="272" x2="1200" y2="272"/>
+      <line x1="0" y1="296" x2="1200" y2="296"/>
+      <line x1="600" y1="230" x2="300" y2="300"/>
+      <line x1="600" y1="230" x2="900" y2="300"/>
+      <line x1="600" y1="230" x2="0" y2="290"/>
+      <line x1="600" y1="230" x2="1200" y2="290"/>
+      <line x1="600" y1="230" x2="600" y2="300"/>
+    </g>
+
+    <!-- simbolos -->
+    <g font-family="Consolas, 'Courier New', monospace" font-weight="700" fill="#ffd54a" filter="url(#glow)" opacity="0.75">
+      <text class="float" x="1060" y="70" font-size="34">&lt;/&gt;</text>
+      <text class="float f2" x="1100" y="200" font-size="30">{ }</text>
+      <text class="float f3" x="380" y="60" font-size="22" opacity="0.6">0101</text>
+      <text class="float f2" x="960" y="250" font-size="22" opacity="0.6">1010</text>
+    </g>
+    <g fill="#fff3b0">
+      <path class="twinkle" d="M80 50 l6 16 16 6 -16 6 -6 16 -6 -16 -16 -6 16 -6z"/>
+      <path class="twinkle t2" d="M360 230 l4 11 11 4 -11 4 -4 11 -4 -11 -11 -4 11 -4z"/>
+      <path class="twinkle t3" d="M1010 130 l5 13 13 5 -13 5 -5 13 -5 -13 -13 -5 13 -5z"/>
+      <path class="twinkle t2" d="M720 40 l4 10 10 4 -10 4 -4 10 -4 -10 -10 -4 10 -4z"/>
+    </g>
+
+    <!-- ordenador -->
+    <g class="pc">
+      <path d="M232 222 h36 l9 24 h-54z" fill="url(#gold)"/>
+      <rect x="205" y="244" width="90" height="10" rx="5" fill="url(#gold)"/>
+      <rect x="150" y="70" width="200" height="158" rx="20" fill="url(#gold)"/>
+      <rect x="162" y="82" width="176" height="124" rx="12" fill="url(#screen)"/>
+      <circle cx="176" cy="94" r="4" fill="#ff5f7e"/>
+      <circle cx="188" cy="94" r="4" fill="#ffd54a"/>
+      <circle cx="200" cy="94" r="4" fill="#7cff9c"/>
+      <text x="242" y="186" text-anchor="middle" font-family="'Segoe UI Black', 'Arial Black', Impact, sans-serif" font-weight="900" font-size="84" fill="url(#shine)" filter="url(#glow)" letter-spacing="-3">L6</text>
+      <rect class="blink" x="290" y="172" width="20" height="8" rx="2" fill="#ffd54a"/>
+    </g>
+
+    <!-- titulo -->
+    <text x="430" y="150" font-family="'Segoe UI Black', 'Arial Black', Impact, sans-serif" font-weight="900" font-size="96" fill="url(#shine)" filter="url(#glow)" letter-spacing="2">lilzsix</text>
+    <g clip-path="url(#typeclip)">
+      <text x="432" y="205" font-family="Consolas, 'Courier New', monospace" font-size="28" fill="#e9d7ff">&gt; Dev · MotorHood Mapa · Windows · iOS · Android</text>
+    </g>
+  </g>
+  <rect x="3" y="3" width="1194" height="294" rx="22" fill="none" stroke="url(#gold)" stroke-width="6"/>
+</svg>
