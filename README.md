@@ -34,15 +34,16 @@
 
 <p align="center">
   <a href="https://github.com/lilzsix/motorhood-mapa">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=lilzsix&repo=motorhood-mapa&theme=tokyonight&hide_border=true" alt="MotorHood Mapa"/>
+    <img src="https://img.shields.io/badge/🚗_MotorHood_Mapa-Ver_proyecto-0f2027?style=for-the-badge&labelColor=2c5364" alt="MotorHood Mapa"/>
   </a>
 </p>
+<p align="center"><i>Actualizaciones automáticas de la app MotorHood Mapa para Windows, iPhone y Android</i></p>
 
 ### 📊 Estadísticas
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=lilzsix&show_icons=true&theme=tokyonight&hide_border=true&locale=es" alt="stats"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=lilzsix&layout=compact&theme=tokyonight&hide_border=true&locale=es" alt="lenguajes"/>
+  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=lilzsix&theme=tokyonight" alt="stats"/>
+  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=lilzsix&theme=tokyonight" alt="lenguajes"/>
 </p>
 
 <p align="center">
