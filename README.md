@@ -83,9 +83,9 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/lilzsix/lilzsix/output/snake.svg"/>
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/lilzsix/lilzsix/output/snake-light.svg"/>
-    <img src="https://raw.githubusercontent.com/lilzsix/lilzsix/output/snake.svg" alt="serpiente comiéndose mis contribuciones"/>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/lilzsix/lilzsix/refs/heads/output/snake.svg"/>
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/lilzsix/lilzsix/refs/heads/output/snake-light.svg"/>
+    <img src="https://raw.githubusercontent.com/lilzsix/lilzsix/refs/heads/output/snake.svg" alt="serpiente comiéndose mis contribuciones"/>
   </picture>
 </p>
 
