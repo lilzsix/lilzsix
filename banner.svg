@@ -97,7 +97,7 @@
     <!-- titulo -->
     <text x="430" y="150" font-family="'Segoe UI Black', 'Arial Black', Impact, sans-serif" font-weight="900" font-size="96" fill="url(#shine)" filter="url(#glow)" letter-spacing="2">lilzsix</text>
     <g clip-path="url(#typeclip)">
-      <text x="432" y="205" font-family="Consolas, 'Courier New', monospace" font-size="28" fill="#e9d7ff">&gt; Dev · MotorHood Mapa · Windows · iOS · Android</text>
+      <text x="432" y="205" font-family="Consolas, 'Courier New', monospace" font-size="28" fill="#e9d7ff">&gt; Dev · Windows · iOS · Android</text>
     </g>
   </g>
   <rect x="3" y="3" width="1194" height="294" rx="22" fill="none" stroke="url(#gold)" stroke-width="6"/>

@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=FFD54A&center=true&vCenter=true&width=600&lines=%C2%A1Hola!+Soy+lilzsix+%F0%9F%91%8B;Creador+de+MotorHood+Mapa+%F0%9F%9A%97;Apps+para+Windows%2C+iPhone+y+Android+%F0%9F%93%B1" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=FFD54A&center=true&vCenter=true&width=600&lines=%C2%A1Hola!+Soy+lilzsix+%F0%9F%91%8B;Apps+para+Windows%2C+iPhone+y+Android+%F0%9F%93%B1" alt="Typing SVG" />
 </p>
 
 <p align="center">
@@ -17,7 +17,6 @@
 
 ### 🙋 Sobre mí
 
-- 🚗 Estoy creando **MotorHood Mapa**, una app de mapas para conductores
 - 📱 Desarrollo para **Windows, iPhone y Android**
 - 📍 Desde **España**
 - ⚡ Me gusta construir cosas útiles para el día a día
@@ -35,42 +34,6 @@
   <img src="https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white"/>
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
 </p>
-
-### 🚀 Proyecto destacado
-
-<table align="center">
-  <tr>
-    <td width="130" align="center" valign="middle">
-      <a href="https://github.com/lilzsix/motorhood-mapa">
-        <img src="https://raw.githubusercontent.com/lilzsix/motorhood-mapa/main/icon.png" width="110" alt="Icono de MotorHood Mapa"/>
-      </a>
-    </td>
-    <td valign="middle">
-      <h3>🚗 MotorHood Mapa</h3>
-      <p>App de mapas para conductores: panel de eventos, avisos y favoritos.<br/>Se actualiza sola desde GitHub.</p>
-      <p>
-        <a href="https://github.com/lilzsix/motorhood-mapa/releases/latest"><img src="https://img.shields.io/github/v/release/lilzsix/motorhood-mapa?label=Actual&style=flat-square&color=ffd54a&labelColor=4a148c" alt="versión"/></a>
-        <img src="https://img.shields.io/github/release-date/lilzsix/motorhood-mapa?label=Actualizada&style=flat-square&color=7b2ff7&labelColor=1a0533" alt="fecha"/>
-        <img src="https://img.shields.io/github/downloads/lilzsix/motorhood-mapa/total?label=Descargas&style=flat-square&color=b388ff&labelColor=1a0533" alt="descargas"/>
-      </p>
-      <p>
-        <a href="https://github.com/lilzsix/motorhood-mapa/releases/latest"><img src="https://img.shields.io/badge/Windows-Descargar-0078D6?style=for-the-badge&logo=windows&logoColor=white" alt="Descargar para Windows"/></a>
-        <a href="https://github.com/lilzsix/motorhood-mapa/releases/latest/download/MotorHood-Mapa-Android.apk"><img src="https://img.shields.io/badge/Android-Descargar-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Descargar para Android"/></a>
-        <a href="https://github.com/lilzsix/motorhood-mapa/releases/latest/download/MotorHood-Mapa-iPhone.ipa"><img src="https://img.shields.io/badge/iPhone-Descargar-000000?style=for-the-badge&logo=apple&logoColor=white" alt="Descargar para iPhone"/></a>
-      </p>
-    </td>
-  </tr>
-</table>
-
-#### 📰 Últimas novedades
-
-<!-- NOVEDADES:INICIO -->
-<p><b>🆕 <a href="https://github.com/lilzsix/motorhood-mapa/releases/tag/v1.5.0">v1.5.0</a></b> · 10 de diciembre de 2026</p>
-
-- La app se actualiza sola desde GitHub (Windows: automático; Android: aviso y un toque).
-- Versión para Android.
-- Las funciones (panel de eventos, avisos, favoritos…) se actualizan en minutos sin reinstalar.
-<!-- NOVEDADES:FIN -->
 
 ### 📊 Estadísticas
 
