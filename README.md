@@ -49,7 +49,7 @@
       <h3>🚗 MotorHood Mapa</h3>
       <p>App de mapas para conductores: panel de eventos, avisos y favoritos.<br/>Se actualiza sola desde GitHub.</p>
       <p>
-        <a href="https://github.com/lilzsix/motorhood-mapa/releases/latest"><img src="https://img.shields.io/github/v/release/lilzsix/motorhood-mapa?label=Versión&style=flat-square&color=ffd54a&labelColor=4a148c" alt="versión"/></a>
+        <a href="https://github.com/lilzsix/motorhood-mapa/releases/latest"><img src="https://img.shields.io/github/v/release/lilzsix/motorhood-mapa?label=Versi%C3%B3n&style=flat-square&color=ffd54a&labelColor=4a148c" alt="versión"/></a>
         <img src="https://img.shields.io/github/release-date/lilzsix/motorhood-mapa?label=Actualizada&style=flat-square&color=7b2ff7&labelColor=1a0533" alt="fecha"/>
         <img src="https://img.shields.io/github/downloads/lilzsix/motorhood-mapa/total?label=Descargas&style=flat-square&color=b388ff&labelColor=1a0533" alt="descargas"/>
       </p>
