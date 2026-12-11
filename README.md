@@ -38,12 +38,29 @@
 
 ### 🚀 Proyecto destacado
 
-<p align="center">
-  <a href="https://github.com/lilzsix/motorhood-mapa">
-    <img src="https://img.shields.io/badge/🚗_MotorHood_Mapa-Ver_proyecto-ffd54a?style=for-the-badge&labelColor=4a148c" alt="MotorHood Mapa"/>
-  </a>
-</p>
-<p align="center"><i>Actualizaciones automáticas de la app MotorHood Mapa para Windows, iPhone y Android</i></p>
+<table align="center">
+  <tr>
+    <td width="130" align="center" valign="middle">
+      <a href="https://github.com/lilzsix/motorhood-mapa">
+        <img src="https://raw.githubusercontent.com/lilzsix/motorhood-mapa/main/icon.png" width="110" alt="Icono de MotorHood Mapa"/>
+      </a>
+    </td>
+    <td valign="middle">
+      <h3>🚗 MotorHood Mapa</h3>
+      <p>App de mapas para conductores: panel de eventos, avisos y favoritos.<br/>Se actualiza sola desde GitHub.</p>
+      <p>
+        <a href="https://github.com/lilzsix/motorhood-mapa/releases/latest"><img src="https://img.shields.io/github/v/release/lilzsix/motorhood-mapa?label=Versión&style=flat-square&color=ffd54a&labelColor=4a148c" alt="versión"/></a>
+        <img src="https://img.shields.io/github/release-date/lilzsix/motorhood-mapa?label=Actualizada&style=flat-square&color=7b2ff7&labelColor=1a0533" alt="fecha"/>
+        <img src="https://img.shields.io/github/downloads/lilzsix/motorhood-mapa/total?label=Descargas&style=flat-square&color=b388ff&labelColor=1a0533" alt="descargas"/>
+      </p>
+      <p>
+        <a href="https://github.com/lilzsix/motorhood-mapa/releases/latest"><img src="https://img.shields.io/badge/Windows-Descargar-0078D6?style=for-the-badge&logo=windows&logoColor=white" alt="Descargar para Windows"/></a>
+        <a href="https://github.com/lilzsix/motorhood-mapa/releases/latest/download/MotorHood-Mapa-Android.apk"><img src="https://img.shields.io/badge/Android-Descargar-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Descargar para Android"/></a>
+        <a href="https://github.com/lilzsix/motorhood-mapa/releases/latest/download/MotorHood-Mapa-iPhone.ipa"><img src="https://img.shields.io/badge/iPhone-Descargar-000000?style=for-the-badge&logo=apple&logoColor=white" alt="Descargar para iPhone"/></a>
+      </p>
+    </td>
+  </tr>
+</table>
 
 ### 📊 Estadísticas
 
@@ -54,6 +71,22 @@
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=lilzsix&hide_border=true&locale=es&background=1A0533&ring=FFD54A&fire=FFD54A&currStreakLabel=FFD54A&currStreakNum=FFFFFF&sideNums=FFD54A&sideLabels=E9D7FF&dates=B388FF&stroke=7B2FF7" alt="racha"/>
+</p>
+
+### 📈 Actividad
+
+<p align="center">
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=lilzsix&bg_color=1a0533&color=e9d7ff&line=ffd54a&point=ffffff&area=true&area_color=7b2ff7&title_color=ffd54a&hide_border=true&custom_title=Mi%20actividad%20en%20los%20%C3%BAltimos%2031%20d%C3%ADas" alt="gráfico de actividad"/>
+</p>
+
+### 🐍 Mis contribuciones
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/lilzsix/lilzsix/output/snake.svg"/>
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/lilzsix/lilzsix/output/snake-light.svg"/>
+    <img src="https://raw.githubusercontent.com/lilzsix/lilzsix/output/snake.svg" alt="serpiente comiéndose mis contribuciones"/>
+  </picture>
 </p>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:ffd54a,50:7b2ff7,100:1a0533&height=120&section=footer" width="100%"/>

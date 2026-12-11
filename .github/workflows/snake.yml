@@ -1,0 +1,34 @@
+name: Serpiente de contribuciones
+
+on:
+  schedule:
+    - cron: "0 3 * * *"
+  workflow_dispatch:
+  push:
+    branches: [master]
+    paths: [.github/workflows/snake.yml]
+
+permissions:
+  contents: write
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Generar serpiente
+        uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/snake.svg?palette=github-dark&color_snake=#ffd54a&color_dots=#1a0533,#4a148c,#7b2ff7,#b388ff,#e9d7ff
+            dist/snake-light.svg?color_snake=#7b2ff7&color_dots=#ebedf0,#e9d7ff,#b388ff,#7b2ff7,#4a148c
+
+      - name: Publicar en la rama output
+        uses: crazy-max/ghaction-github-pages@v4
+        with:
+          target_branch: output
+          build_dir: dist
+          commit_message: "Actualizar serpiente"
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
