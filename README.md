@@ -62,6 +62,16 @@
   </tr>
 </table>
 
+#### 📰 Últimas novedades
+
+<!-- NOVEDADES:INICIO -->
+<p><b>🆕 <a href="https://github.com/lilzsix/motorhood-mapa/releases/tag/v1.5.0">v1.5.0</a></b> · 10 de diciembre de 2026</p>
+
+- La app se actualiza sola desde GitHub (Windows: automático; Android: aviso y un toque).
+- Versión para Android.
+- Las funciones (panel de eventos, avisos, favoritos…) se actualizan en minutos sin reinstalar.
+<!-- NOVEDADES:FIN -->
+
 ### 📊 Estadísticas
 
 <p align="center">
