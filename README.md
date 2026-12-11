@@ -1,15 +1,19 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=180&section=header&text=lilzsix&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38" width="100%"/>
-
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=%C2%A1Hola!+Soy+lilzsix+%F0%9F%91%8B;Creador+de+MotorHood+Mapa+%F0%9F%9A%97;Apps+para+Windows%2C+iPhone+y+Android+%F0%9F%93%B1" alt="Typing SVG" />
+  <img src="./banner.svg" width="100%" alt="lilzsix banner"/>
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=lilzsix&color=36bcf7&style=flat-square&label=Visitas" alt="visitas"/>
-  <img src="https://img.shields.io/github/followers/lilzsix?label=Seguidores&style=flat-square&color=36bcf7" alt="seguidores"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=FFD54A&center=true&vCenter=true&width=600&lines=%C2%A1Hola!+Soy+lilzsix+%F0%9F%91%8B;Creador+de+MotorHood+Mapa+%F0%9F%9A%97;Apps+para+Windows%2C+iPhone+y+Android+%F0%9F%93%B1" alt="Typing SVG" />
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=lilzsix&color=7b2ff7&style=flat-square&label=Visitas" alt="visitas"/>
+  <img src="https://img.shields.io/github/followers/lilzsix?label=Seguidores&style=flat-square&color=ffd54a&labelColor=4a148c" alt="seguidores"/>
 </p>
 
 ---
+
+<img align="right" src="./avatar.png" width="170" alt="L6"/>
 
 ### 🙋 Sobre mí
 
@@ -17,6 +21,8 @@
 - 📱 Desarrollo para **Windows, iPhone y Android**
 - 📍 Desde **España**
 - ⚡ Me gusta construir cosas útiles para el día a día
+
+<br clear="right"/>
 
 ### 🛠️ Tecnologías
 
@@ -34,7 +40,7 @@
 
 <p align="center">
   <a href="https://github.com/lilzsix/motorhood-mapa">
-    <img src="https://img.shields.io/badge/🚗_MotorHood_Mapa-Ver_proyecto-0f2027?style=for-the-badge&labelColor=2c5364" alt="MotorHood Mapa"/>
+    <img src="https://img.shields.io/badge/🚗_MotorHood_Mapa-Ver_proyecto-ffd54a?style=for-the-badge&labelColor=4a148c" alt="MotorHood Mapa"/>
   </a>
 </p>
 <p align="center"><i>Actualizaciones automáticas de la app MotorHood Mapa para Windows, iPhone y Android</i></p>
@@ -42,12 +48,12 @@
 ### 📊 Estadísticas
 
 <p align="center">
-  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=lilzsix&theme=tokyonight" alt="stats"/>
-  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=lilzsix&theme=tokyonight" alt="lenguajes"/>
+  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=lilzsix&theme=dracula" alt="stats"/>
+  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=lilzsix&theme=dracula" alt="lenguajes"/>
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=lilzsix&theme=tokyonight&hide_border=true&locale=es" alt="racha"/>
+  <img src="https://streak-stats.demolab.com?user=lilzsix&hide_border=true&locale=es&background=1A0533&ring=FFD54A&fire=FFD54A&currStreakLabel=FFD54A&currStreakNum=FFFFFF&sideNums=FFD54A&sideLabels=E9D7FF&dates=B388FF&stroke=7B2FF7" alt="racha"/>
 </p>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=120&section=footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:ffd54a,50:7b2ff7,100:1a0533&height=120&section=footer" width="100%"/>
